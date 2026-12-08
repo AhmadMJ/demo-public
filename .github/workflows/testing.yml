@@ -6,7 +6,7 @@ on:
       ref:
         description: 'Git ref'
         required: false
-    environment:
+      environment:
         description: 'Target environment'
         required: true
         type: choice
