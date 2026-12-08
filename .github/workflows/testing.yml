@@ -1,0 +1,23 @@
+name: Testing Pipeline
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: 'Git ref'
+        required: false
+
+jobs:
+  test-pipeline:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v7
+        ref: ${{ inputs.ref || github.event.repository.default_branch }}
+
+      - name: check file my-env.txt
+        run: cat my-env.txt
+
+      - name: Check env Variable
+        run: echo "Environment Secret USERNAME : ${{ vars.USERNAME }}"
