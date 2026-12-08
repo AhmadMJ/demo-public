@@ -20,4 +20,4 @@ jobs:
         run: cat my-env.txt
 
       - name: Check env Variable
-        run: echo "Environment Secret USERNAME : ${{ vars.USERNAME }}"
+        run: echo "Environment Secret USERNAME = ${{ vars.USERNAME }}"
