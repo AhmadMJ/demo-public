@@ -6,11 +6,18 @@ on:
       ref:
         description: 'Git ref'
         required: false
+    environment:
+        description: 'Target environment'
+        required: true
+        type: choice
+        options:
+          - DEV
+          - PROD
 
 jobs:
   test-pipeline:
     runs-on: ubuntu-latest
-
+    environment: ${{ inputs.environment }}
     steps:
       - name: Checkout Code
         uses: actions/checkout@v7
