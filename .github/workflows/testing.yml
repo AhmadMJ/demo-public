@@ -24,8 +24,8 @@ jobs:
         with:
           ref: ${{ inputs.ref || github.event.repository.default_branch }}
 
-      - name: Workflow MAIN
-        run: echo "Running workflow from MAIN branch"
+      - name: Workflow dev
+        run: echo "Running workflow from dev branch"
 
       - name: check file my-env.txt
         run: cat my-env.txt
