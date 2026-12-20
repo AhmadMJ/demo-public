@@ -18,6 +18,6 @@ jobs:
     steps:
       - name: "Print Variables"
         run: |
-          echo "Username: ${{ vars.USERNAME }}
-          echo "Password: ${{ secrets.PASSWORD }}
+          echo "Username: ${{ vars.USERNAME }}"
+          echo "Password: ${{ secrets.PASSWORD }}"
     
